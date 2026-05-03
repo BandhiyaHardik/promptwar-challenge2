@@ -1,0 +1,13 @@
+{
+  "name": "election-guide-ai",
+  "version": "1.0.0",
+  "description": "Election Guide AI — Your Smart Voting Companion. India-focused election education assistant.",
+  "private": true,
+  "scripts": {
+    "dev": "npx -y serve . -l 5500 --cors",
+    "test": "node tests/basic-tests.js",
+    "deploy": "firebase deploy"
+  },
+  "keywords": ["election", "voting", "india", "education", "firebase"],
+  "license": "MIT"
+}

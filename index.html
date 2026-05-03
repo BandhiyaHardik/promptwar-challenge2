@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Election Guide AI — Learn about the Indian election process, voting steps, required documents, and more in a simple, interactive way.">
+  <meta name="theme-color" content="#080e1a">
+  <title>Election Guide AI — Your Smart Voting Companion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗳️</text></svg>">
+
+  <link rel="stylesheet" href="src/css/variables.css">
+  <link rel="stylesheet" href="src/css/base.css">
+  <link rel="stylesheet" href="src/css/layout.css">
+  <link rel="stylesheet" href="src/css/components.css">
+  <link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body>
+  <div id="app" role="application" aria-label="Election Guide AI">
+    <div class="auth-screen" style="flex-direction:column;gap:16px;">
+      <div class="spinner"></div>
+      <p style="color:var(--color-text-muted);font-size:0.875rem;">Loading...</p>
+    </div>
+  </div>
+  <div class="toast-container" id="toast-container"></div>
+  <script type="module" src="src/js/app.js"></script>
+</body>
+</html>

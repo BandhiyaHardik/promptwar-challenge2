@@ -1,0 +1,399 @@
+/* ==========================================================================
+   Election Guide AI — Component Styles V2
+   Professional layout for Chat, Timeline, Reminders, and Checklist
+   ========================================================================== */
+
+/* Section Headers */
+.section-header-box {
+  max-width: 800px;
+  margin-bottom: var(--space-12);
+}
+
+.section-header-box h1 {
+  font-size: 3rem;
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.04em;
+}
+
+.section-header-box p {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+/* ======== CHAT MODULE ======== */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 120px);
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  scroll-behavior: smooth;
+}
+
+/* Welcome View */
+.welcome-view {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-12) 0;
+  text-align: center;
+}
+
+.welcome-header {
+  margin-bottom: var(--space-16);
+}
+
+.welcome-icon-box {
+  width: 64px;
+  height: 64px;
+  background: var(--color-brand-glow);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto var(--space-6);
+  border: 1px solid var(--border-color);
+}
+
+.welcome-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.03em;
+}
+
+.welcome-header p {
+  font-size: 1.1rem;
+  color: var(--color-text-muted);
+}
+
+.welcome-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.welcome-card-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: var(--transition-base);
+  text-align: left;
+}
+
+.welcome-card-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--color-brand);
+  transform: translateY(-2px);
+}
+
+.welcome-card-item .wc-icon {
+  font-size: 1.5rem;
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-card-item h3 {
+  font-size: 1rem;
+  margin-bottom: 2px;
+}
+
+.welcome-card-item p {
+  font-size: 0.8rem;
+  color: var(--color-text-dim);
+}
+
+/* Message Bubbles */
+.message-row {
+  display: flex;
+  gap: var(--space-4);
+  max-width: 85%;
+}
+
+.message-row.user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.message-row.bot {
+  align-self: flex-start;
+}
+
+.bot-avatar-circle {
+  width: 32px;
+  height: 32px;
+  background: var(--color-brand-dark);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.bubble {
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-lg);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  position: relative;
+}
+
+.message-row.bot .bubble {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-top-left-radius: 4px;
+  color: var(--color-text-main);
+}
+
+.message-row.user .bubble {
+  background: var(--color-brand);
+  color: white;
+  border-top-right-radius: 4px;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.chat-footer {
+  padding: var(--space-6) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.chat-input-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-1);
+}
+
+.chat-input-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: var(--space-3) var(--space-4);
+  color: white;
+  outline: none;
+}
+
+.chat-send-btn {
+  width: 44px;
+  height: 44px;
+  background: var(--color-brand);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.chat-suggestions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: var(--space-2) var(--space-4);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+/* ======== TIMELINE V2 ======== */
+.timeline-v2 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding-left: var(--space-12);
+}
+
+.timeline-v2::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--color-saffron), var(--color-brand), var(--color-green));
+  opacity: 0.2;
+}
+
+.timeline-v2-item {
+  position: relative;
+  display: flex;
+  gap: var(--space-8);
+}
+
+.timeline-v2-marker {
+  position: absolute;
+  left: -24px;
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: var(--shadow-glow);
+  transform: translateX(-50%);
+}
+
+.timeline-v2-content {
+  flex: 1;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.02);
+  transition: var(--transition-base);
+}
+
+.timeline-v2-item:hover .timeline-v2-content {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--color-brand);
+  transform: translateX(10px);
+}
+
+/* ======== REMINDERS V2 ======== */
+.reminders-grid-v2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-6);
+}
+
+.reminder-card-v2 {
+  padding: var(--space-6);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  transition: var(--transition-base);
+}
+
+.reminder-card-v2:hover {
+  border-color: var(--color-brand);
+  transform: translateY(-5px);
+}
+
+/* ======== CHECKLIST V2 ======== */
+.checklist-v2-container {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.checklist-v2-progress {
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.progress-percent {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-brand-light);
+}
+
+.progress-bar-bg {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--color-brand);
+  width: 0%;
+  transition: width var(--transition-slow);
+}
+
+.checklist-v2-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.checklist-v2-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: var(--transition-base);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.checklist-v2-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.checklist-v2-item.checked {
+  border-color: var(--color-success);
+  background: rgba(16, 185, 129, 0.05);
+}
+
+.check-box {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition-fast);
+  color: transparent;
+}
+
+.checklist-v2-item.checked .check-box {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: white;
+}
+
+/* Utilities */
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-white), var(--color-green));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
